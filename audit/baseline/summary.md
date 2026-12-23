@@ -2,7 +2,7 @@
 
 - **Site:** https://rocmakers.org
 - **Automated pass:** 2026-09-26, axe-core 4.13.0, WCAG 2.0/2.1/2.2 A and AA rules, plus a 320px reflow check
-- **Manual pass:** 2026-12-23, live pages in the browser; keyboard, structure, zoom/reflow, target size, reduced motion, and color-cue checks from `AXE-README.md`
+- **Manual pass:** 2026-12-23, live pages in the browser; keyboard, VoiceOver, structure, zoom/reflow, target size, reduced motion, and color-cue checks from `AXE-README.md`
 - **Scope:** 9 pages
 
 > Automated tools find only part of the real issues. Manual rows in `findings.csv` use `how_found` values such as `manual: keyboard`.
@@ -64,11 +64,12 @@ Checked every in-scope page for the keyboard, structure, zoom, and other items i
 - Reduced motion stops the home hero animation.
 - Mobile menu on Home opens, closes with Escape, and returns focus to the toggle.
 - Focus is correct on all 9 pages: rings are visible, not hidden behind the sticky header, and Tab order follows the visual order (keyboard check in a focused browser, 2026-12-23).
+- VoiceOver on the 9 pages is correct: titles, headings, landmarks, names, and reading order held (VoiceOver, 2026-12-23). Named regions such as “Come to an open house” are announced as expected. Existing findings B010 and B011 still stand.
 
 ### Not fully verified
 
-- NVDA/VoiceOver: not run.
 - PayPal iframe internals and Reservations booking widgets behind the password.
+- Newsletter success or failure announcements (4.1.3): confirmation happens on Mailchimp in a new tab, and a real signup was not completed.
 - axe `needs-review.csv` color-contrast items, which still need a hand check.
 
 ## Lighthouse scores (fill in by hand)

@@ -46,7 +46,7 @@ Join, subscribe, donate, and reserve are the reasons the site exists. They get t
 
 ## 4. (Pending the manual audit)
 
-The automated pass only covers what axe can detect. The fourth principle should come from the remaining keyboard, screen reader, and zoom findings. Focus rings, sticky-header overlap, and Tab order held on all 9 pages. Remaining candidates:
+The automated pass only covers what axe can detect. Focus, Tab order, and VoiceOver held on all 9 pages. Remaining candidates for the fourth principle:
 
-- **Works without seeing it:** if headings, landmarks, labels, or status messages are missing. The skip link does not move focus to main (B010), and PayPal iframes share the title “PayPal” (B011).
+- **Works without seeing it:** headings, landmarks, and most names held. Two gaps remain: the skip link does not move focus to main (B010), and PayPal iframes share the title “PayPal” (B011).
 - **Holds up at any size:** if zoom or 320px reflow breaks layouts. The 320px and 200% checks so far found no overflow.
