@@ -2,7 +2,7 @@
   "name": "@jig/tokens",
   "version": "1.0.0",
   "private": true,
-  "description": "Primitive design tokens built to CSS custom properties",
+  "description": "Brand design tokens built to CSS custom properties",
   "exports": {
     "./css": "./dist/css/tokens.css"
   },
@@ -10,7 +10,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "style-dictionary build --config sd.config.mjs"
+    "build": "style-dictionary build --config sd.config.mjs && node scripts/check-contrast.mjs",
+    "check-contrast": "node scripts/check-contrast.mjs"
   },
   "license": "ISC",
   "type": "module",

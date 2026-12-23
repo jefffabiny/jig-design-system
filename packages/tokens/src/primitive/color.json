@@ -1,9 +1,65 @@
 {
   "color": {
     "$type": "color",
-    "neutral": {
-      "900": { "$value": "#1a1a1a" },
-      "0": { "$value": "#ffffff" }
+    "brand": {
+      "blue": {
+        "$value": "#26326a",
+        "$description": "Rochester Makerspace --rm-blue"
+      },
+      "blue-mid": {
+        "$value": "#4069b2",
+        "$description": "Rochester Makerspace --rm-blue-mid"
+      },
+      "blue-light": {
+        "$value": "#688dc1",
+        "$description": "Rochester Makerspace --rm-blue-light. UI only on white: 3.40:1."
+      },
+      "orange": {
+        "$value": "#f26522",
+        "$description": "Rochester Makerspace --rm-orange. Brand accent. Not for text or white-on-fill: 3.15:1."
+      },
+      "orange-deep": {
+        "$value": "#e42f22",
+        "$description": "Rochester Makerspace --rm-orange-deep. Brand accent. Not for text: 4.44:1 on white."
+      },
+      "orange-light": {
+        "$value": "#f7915e",
+        "$description": "Rochester Makerspace --rm-orange-light"
+      },
+      "ink": {
+        "$value": "#1a2248",
+        "$description": "Rochester Makerspace --rm-ink"
+      },
+      "muted": {
+        "$value": "#4a5680",
+        "$description": "Rochester Makerspace --rm-muted"
+      },
+      "wash": {
+        "$value": "#eef2f8",
+        "$description": "Rochester Makerspace --rm-wash"
+      },
+      "wash-warm": {
+        "$value": "#fff4ed",
+        "$description": "Rochester Makerspace --rm-wash-warm"
+      }
+    },
+    "orange": {
+      "strong": {
+        "$value": "#943e15",
+        "$description": "Accessible action orange. White text 7.10:1. See docs/adr/0001-accessible-action-oranges.md"
+      }
+    },
+    "red": {
+      "strong": {
+        "$value": "#ab231a",
+        "$description": "Accessible deep orange/red. White text 7.03:1. See docs/adr/0001-accessible-action-oranges.md"
+      }
+    },
+    "white": { "$value": "#ffffff" },
+    "black": { "$value": "#000000" },
+    "night": {
+      "$value": "#0f1428",
+      "$description": "Dark surface from the live site"
     }
   }
 }

@@ -1,0 +1,93 @@
+{
+  "color": {
+    "$type": "color",
+    "text": {
+      "default": {
+        "$value": "{color.brand.ink}",
+        "$description": "Body text. Pair with surface.default or surface.subtle."
+      },
+      "muted": {
+        "$value": "{color.brand.muted}",
+        "$description": "Secondary text. Pair with surface.default or surface.subtle."
+      },
+      "brand": {
+        "$value": "{color.brand.blue}",
+        "$description": "Brand text and links on light surfaces."
+      },
+      "inverse": {
+        "$value": "{color.white}",
+        "$description": "Text on brand or night surfaces."
+      },
+      "action": {
+        "$value": "{color.orange.strong}",
+        "$description": "Action-colored text on light surfaces."
+      }
+    },
+    "surface": {
+      "default": {
+        "$value": "{color.white}",
+        "$description": "Page background. Pair with text.default."
+      },
+      "subtle": {
+        "$value": "{color.brand.wash}",
+        "$description": "Alternate section background. Pair with text.default."
+      },
+      "warm": {
+        "$value": "{color.brand.wash-warm}",
+        "$description": "Warm alternate background. Pair with text.default."
+      },
+      "brand": {
+        "$value": "{color.brand.blue}",
+        "$description": "Brand panel. Pair with text.inverse."
+      },
+      "inverse": {
+        "$value": "{color.brand.ink}",
+        "$description": "Dark panel. Pair with text.inverse."
+      }
+    },
+    "action": {
+      "primary": {
+        "background": {
+          "$value": "{color.orange.strong}",
+          "$description": "Primary button fill. Pair with action.primary.text."
+        },
+        "text": {
+          "$value": "{color.white}",
+          "$description": "Primary button label. Pair with action.primary.background."
+        }
+      },
+      "secondary": {
+        "background": {
+          "$value": "{color.brand.blue}",
+          "$description": "Secondary button fill. Pair with action.secondary.text."
+        },
+        "text": {
+          "$value": "{color.white}",
+          "$description": "Secondary button label. Pair with action.secondary.background."
+        }
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{color.brand.blue}",
+        "$description": "Default UI border. 3:1 against surface.default."
+      },
+      "accent": {
+        "$value": "{color.brand.orange}",
+        "$description": "Brand accent border. 3.15:1 against white, enough for UI, not for text."
+      }
+    },
+    "status": {
+      "danger": {
+        "background": {
+          "$value": "{color.red.strong}",
+          "$description": "Danger fill. Pair with status.danger.text."
+        },
+        "text": {
+          "$value": "{color.white}",
+          "$description": "Danger label. Pair with status.danger.background."
+        }
+      }
+    }
+  }
+}
