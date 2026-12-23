@@ -65,12 +65,12 @@ Checked every in-scope page for the keyboard, structure, zoom, and other items i
 - Mobile menu on Home opens, closes with Escape, and returns focus to the toggle.
 - Focus is correct on all 9 pages: rings are visible, not hidden behind the sticky header, and Tab order follows the visual order (keyboard check in a focused browser, 2026-12-23).
 - VoiceOver on the 9 pages is correct: titles, headings, landmarks, names, and reading order held (VoiceOver, 2026-12-23). Named regions such as “Come to an open house” are announced as expected. Existing findings B010 and B011 still stand.
+- axe DevTools review of the incomplete color-contrast items found no new failures. The only contrast issues were white text on orange buttons, already logged as B001–B009 (2026-12-23).
 
 ### Not fully verified
 
 - PayPal iframe internals and Reservations booking widgets behind the password.
 - Newsletter success or failure announcements (4.1.3): confirmation happens on Mailchimp in a new tab, and a real signup was not completed.
-- axe `needs-review.csv` color-contrast items, which still need a hand check.
 
 ## Lighthouse scores (fill in by hand)
 
