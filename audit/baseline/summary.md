@@ -1,21 +1,21 @@
-# Baseline accessibility audit: automated pass
+# Baseline accessibility audit
 
 - **Site:** https://rocmakers.org
-- **Date:** 2026-09-26
-- **Engine:** axe-core 4.13.0, WCAG 2.0/2.1/2.2 A and AA rules, plus a 320px reflow check
+- **Automated pass:** 2026-09-26, axe-core 4.13.0, WCAG 2.0/2.1/2.2 A and AA rules, plus a 320px reflow check
+- **Manual pass:** 2026-12-23, live pages in the browser; keyboard, structure, zoom/reflow, target size, reduced motion, and color-cue checks from `AXE-README.md`
 - **Scope:** 9 pages
 
-> Automated tools find only part of the real issues. Keyboard, screen reader, zoom and motion checks are still manual; add those rows to `findings.csv` with `how_found` set to `manual: keyboard`, `manual: NVDA`, etc.
+> Automated tools find only part of the real issues. Manual rows in `findings.csv` use `how_found` values such as `manual: keyboard`.
 
 ## Totals
 
 | Severity | Issue groups |
 |---|---|
 | critical | 0 |
-| serious | 9 |
-| moderate | 0 |
+| serious | 10 |
+| moderate | 1 |
 | minor | 0 |
-| **Total** | **9** |
+| **Total** | **11** |
 
 ## By page
 
@@ -38,6 +38,38 @@ Issues sorted by how many pages they appear on. These point to shared templates 
 | Rule | WCAG | Severity | Pages |
 |---|---|---|---|
 | Elements must meet minimum color contrast ratio thresholds | 1.4.3 | serious | 9 of 9 |
+| Skip link does not move focus to main content | 2.4.1 | serious | sitewide |
+| PayPal iframes titled only “PayPal” | 4.1.2 | moderate | become-a-member |
+
+## Manual pass
+
+Checked every in-scope page for the keyboard, structure, zoom, and other items in `AXE-README.md`. Lighthouse scores above were already recorded and were not re-run.
+
+### Findings
+
+- **B010 (sitewide, 2.4.1):** The skip link is present and CSS is written to reveal it on focus. Activating it sets `#main-content` and scrolls, but focus remains on `BODY`. `#main-content` has no `tabindex`.
+- **B011 (Become a Member, 4.1.2):** Each membership PayPal iframe is titled `PayPal`. Nearby wrappers have labels such as “Subscribe with PayPal: Individual”, but those wrappers have no role, so the frame title is the reliable name.
+
+### Passed or not filed
+
+- Unique titles, one `h1`, landmarks, and heading order held on all 9 pages.
+- Home gallery images have useful alt text; the hero image and Leadership portraits use empty alt beside visible names.
+- FAQ uses native `details`/`summary`; opening an item works. Closed answers are not visible.
+- Reservations password field is labeled and required. A wrong password shows a `role=alert` message tied with `aria-describedby`. `aria-invalid` is not set.
+- Newsletter fields are labeled and required. Empty submit uses the browser’s native required message. Signup confirmation happens on Mailchimp in a new tab; a real signup was not completed, so 4.1.3 was not fully verified.
+- “this form” on Become a Member is weak out of context, but the surrounding sentence names the shelf waitlist, so 2.4.4 is met.
+- 320px and 640px (200% zoom stand-in) reflow: no horizontal overflow on the 9 pages. 200% CSS zoom also showed no overflow or clipped body text.
+- Footer links are about 18–19px tall and spaced far enough apart for the 2.5.8 spacing exception.
+- Current nav items use an underline or a filled button, not color alone.
+- Reduced motion stops the home hero animation.
+- Mobile menu on Home opens, closes with Escape, and returns focus to the toggle.
+
+### Not fully verified
+
+- Visible focus rings and full Tab order: the audit browser tab did not keep document focus, so `:focus` styles did not apply.
+- NVDA/VoiceOver: not run.
+- PayPal iframe internals and Reservations booking widgets behind the password.
+- axe `needs-review.csv` color-contrast items, which still need a hand check.
 
 ## Lighthouse scores (fill in by hand)
 
