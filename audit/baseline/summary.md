@@ -63,10 +63,10 @@ Checked every in-scope page for the keyboard, structure, zoom, and other items i
 - Current nav items use an underline or a filled button, not color alone.
 - Reduced motion stops the home hero animation.
 - Mobile menu on Home opens, closes with Escape, and returns focus to the toggle.
+- Focus is correct on all 9 pages: rings are visible, not hidden behind the sticky header, and Tab order follows the visual order (keyboard check in a focused browser, 2026-12-23).
 
 ### Not fully verified
 
-- Visible focus rings and full Tab order: the audit browser tab did not keep document focus, so `:focus` styles did not apply.
 - NVDA/VoiceOver: not run.
 - PayPal iframe internals and Reservations booking widgets behind the password.
 - axe `needs-review.csv` color-contrast items, which still need a hand check.
