@@ -43,10 +43,3 @@ Join, subscribe, donate, and reserve are the reasons the site exists. They get t
 - Button labels say what happens ("Become a member," not "Submit")
 
 **Tradeoff we accept:** Primary buttons may be visually heavier than the current design.
-
-## 4. (Pending the manual audit)
-
-The automated pass only covers what axe can detect. Focus, Tab order, and VoiceOver held on all 9 pages. Remaining candidates for the fourth principle:
-
-- **Works without seeing it:** headings, landmarks, and most names held. Two gaps remain: the skip link does not move focus to main (B010), and PayPal iframes share the title “PayPal” (B011).
-- **Holds up at any size:** if zoom or 320px reflow breaks layouts. The 320px and 200% checks so far found no overflow.
