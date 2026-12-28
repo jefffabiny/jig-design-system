@@ -1,0 +1,39 @@
+{
+  "card": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface.default}",
+      "$description": "Card fill. Pair with card.text."
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text.default}",
+      "$description": "Card copy. Pair with card.background."
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.border.default}",
+      "$description": "Card border."
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.inset.md}",
+      "$description": "Card padding."
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.surface}",
+      "$description": "Card corner radius."
+    },
+    "shadow": {
+      "$type": "shadow",
+      "$value": "{shadow.raised}",
+      "$description": "Card elevation."
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.stack.md}",
+      "$description": "Gap between card internals."
+    }
+  }
+}

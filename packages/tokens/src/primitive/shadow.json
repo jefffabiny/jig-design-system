@@ -1,0 +1,45 @@
+{
+  "shadow": {
+    "$type": "shadow",
+    "none": {
+      "$value": {
+        "color": "#00000000",
+        "offsetX": "0",
+        "offsetY": "0",
+        "blur": "0",
+        "spread": "0"
+      },
+      "$description": "No elevation."
+    },
+    "sm": {
+      "$value": {
+        "color": "#26326a1f",
+        "offsetX": "0",
+        "offsetY": "2px",
+        "blur": "8px",
+        "spread": "0"
+      },
+      "$description": "Low elevation. Live nav CTA uses a similar 2px 8px shadow."
+    },
+    "md": {
+      "$value": {
+        "color": "#26326a1f",
+        "offsetX": "0",
+        "offsetY": "8px",
+        "blur": "24px",
+        "spread": "0"
+      },
+      "$description": "Menus and raised cards. Matches the live 8px 24px navy shadow."
+    },
+    "lg": {
+      "$value": {
+        "color": "#1a224847",
+        "offsetX": "0",
+        "offsetY": "8px",
+        "blur": "24px",
+        "spread": "0"
+      },
+      "$description": "Hero overlays and high elevation."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "button": {
+    "primary": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.action.primary.background}",
+        "$description": "Primary button fill. Pair with button.primary.text."
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.action.primary.text}",
+        "$description": "Primary button label. Pair with button.primary.background."
+      }
+    },
+    "secondary": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.action.secondary.background}",
+        "$description": "Secondary button fill. Pair with button.secondary.text."
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.action.secondary.text}",
+        "$description": "Secondary button label. Pair with button.secondary.background."
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border.default}",
+        "$description": "Secondary button border. Required in high contrast, where the fill matches the page."
+      }
+    },
+    "min-height": {
+      "$type": "dimension",
+      "$value": "{size.target.primary}",
+      "$description": "Primary and secondary buttons. 44px."
+    },
+    "padding-inline": {
+      "$type": "dimension",
+      "$value": "{space.5}",
+      "$description": "Horizontal button padding."
+    },
+    "padding-block": {
+      "$type": "dimension",
+      "$value": "{space.3}",
+      "$description": "Vertical button padding."
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.control}",
+      "$description": "Button corner radius."
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.inline.sm}",
+      "$description": "Gap between icon and label."
+    },
+    "font-family": {
+      "$type": "fontFamily",
+      "$value": "{font.action.family}",
+      "$description": "Button label family."
+    },
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{font.action.size}",
+      "$description": "Button label size."
+    },
+    "font-weight": {
+      "$type": "fontWeight",
+      "$value": "{font.action.weight}",
+      "$description": "Button label weight."
+    }
+  }
+}

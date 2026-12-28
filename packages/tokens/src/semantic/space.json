@@ -1,0 +1,24 @@
+{
+  "space": {
+    "$type": "dimension",
+    "inset": {
+      "sm": { "$value": "{space.2}", "$description": "Tight padding inside compact controls." },
+      "md": { "$value": "{space.4}", "$description": "Default padding inside controls and cards." },
+      "lg": { "$value": "{space.5}", "$description": "Page gutter. Matches the live 1.25rem inset." }
+    },
+    "stack": {
+      "sm": { "$value": "{space.2}", "$description": "Gap between related lines." },
+      "md": { "$value": "{space.4}", "$description": "Gap between stacked blocks." },
+      "lg": { "$value": "{space.8}", "$description": "Gap between sections inside a page." }
+    },
+    "inline": {
+      "sm": { "$value": "{space.2}", "$description": "Gap between inline items." },
+      "md": { "$value": "{space.4}", "$description": "Default inline gap. Live header uses 1rem." },
+      "lg": { "$value": "{space.6}", "$description": "Wide inline gap." }
+    },
+    "section": {
+      "$value": "{space.12}",
+      "$description": "Vertical space between page sections."
+    }
+  }
+}

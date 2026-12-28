@@ -1,0 +1,44 @@
+{
+  "field": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface.default}",
+      "$description": "Input fill. Pair with field.text."
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text.default}",
+      "$description": "Input value. Pair with field.background."
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.border.default}",
+      "$description": "Input border. 3:1 against the page."
+    },
+    "min-height": {
+      "$type": "dimension",
+      "$value": "{size.target.primary}",
+      "$description": "Text inputs and selects. 44px."
+    },
+    "padding-inline": {
+      "$type": "dimension",
+      "$value": "{space.inset.md}",
+      "$description": "Horizontal field padding."
+    },
+    "padding-block": {
+      "$type": "dimension",
+      "$value": "{space.inset.sm}",
+      "$description": "Vertical field padding."
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.control}",
+      "$description": "Field corner radius."
+    },
+    "label-gap": {
+      "$type": "dimension",
+      "$value": "{space.stack.sm}",
+      "$description": "Gap between label and control."
+    }
+  }
+}

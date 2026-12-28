@@ -1,0 +1,8 @@
+{
+  "shadow": {
+    "$type": "shadow",
+    "raised": { "$value": "{shadow.sm}", "$description": "Slight lift for hovered controls." },
+    "overlay": { "$value": "{shadow.md}", "$description": "Menus and floating panels." },
+    "modal": { "$value": "{shadow.lg}", "$description": "Dialogs and high overlays." }
+  }
+}

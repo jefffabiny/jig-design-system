@@ -1,0 +1,24 @@
+{
+  "focus": {
+    "color": {
+      "$type": "color",
+      "$value": "{color.brand.orange-light}",
+      "$description": "Focus ring on dark surfaces. 7.96:1 on night."
+    },
+    "color-inverse": {
+      "$type": "color",
+      "$value": "{color.white}",
+      "$description": "Focus ring on brand panels in dark mode."
+    },
+    "width": {
+      "$type": "dimension",
+      "$value": "{size.focus-width}",
+      "$description": "Focus ring thickness."
+    },
+    "offset": {
+      "$type": "dimension",
+      "$value": "{size.focus-offset}",
+      "$description": "Focus ring offset."
+    }
+  }
+}

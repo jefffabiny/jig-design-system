@@ -1,0 +1,15 @@
+{
+  "size": {
+    "$type": "dimension",
+    "target": {
+      "min": {
+        "$value": "{size.min-target}",
+        "$description": "Minimum target. 24px, WCAG 2.5.8."
+      },
+      "primary": {
+        "$value": "{size.primary-target}",
+        "$description": "Primary action target. 44px. Principle 3."
+      }
+    }
+  }
+}

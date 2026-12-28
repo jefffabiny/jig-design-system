@@ -1,0 +1,24 @@
+{
+  "focus": {
+    "color": {
+      "$type": "color",
+      "$value": "{color.brand.blue}",
+      "$description": "Focus ring on light surfaces. 12.02:1 on white."
+    },
+    "color-inverse": {
+      "$type": "color",
+      "$value": "{color.white}",
+      "$description": "Focus ring on brand, inverse, or photo surfaces."
+    },
+    "width": {
+      "$type": "dimension",
+      "$value": "{size.focus-width}",
+      "$description": "Focus ring thickness. 2px meets WCAG 2.4.13."
+    },
+    "offset": {
+      "$type": "dimension",
+      "$value": "{size.focus-offset}",
+      "$description": "Space between the control and the ring so the indicator stays visible."
+    }
+  }
+}

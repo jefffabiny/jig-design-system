@@ -1,0 +1,93 @@
+{
+  "color": {
+    "$type": "color",
+    "text": {
+      "default": {
+        "$value": "{color.white}",
+        "$description": "Body text on dark surfaces."
+      },
+      "muted": {
+        "$value": "{color.brand.blue-light}",
+        "$description": "Secondary text on dark surfaces. 5.36:1 on night."
+      },
+      "brand": {
+        "$value": "{color.brand.blue-light}",
+        "$description": "Brand text and links on dark surfaces."
+      },
+      "inverse": {
+        "$value": "{color.white}",
+        "$description": "Text on brand or inverse dark panels."
+      },
+      "action": {
+        "$value": "{color.brand.orange-light}",
+        "$description": "Action-colored text on dark surfaces. orange.strong fails on night."
+      }
+    },
+    "surface": {
+      "default": {
+        "$value": "{color.night}",
+        "$description": "Dark page background."
+      },
+      "subtle": {
+        "$value": "{color.brand.ink}",
+        "$description": "Raised dark section."
+      },
+      "warm": {
+        "$value": "{color.brand.ink}",
+        "$description": "Warm alternate dark section."
+      },
+      "brand": {
+        "$value": "{color.brand.blue}",
+        "$description": "Brand panel. Pair with text.default in dark mode."
+      },
+      "inverse": {
+        "$value": "{color.brand.ink}",
+        "$description": "Raised dark panel. Pair with text.inverse."
+      }
+    },
+    "action": {
+      "primary": {
+        "background": {
+          "$value": "{color.brand.orange-light}",
+          "$description": "Primary button fill on dark surfaces. Pair with action.primary.text."
+        },
+        "text": {
+          "$value": "{color.night}",
+          "$description": "Primary button label on dark surfaces. 7.96:1."
+        }
+      },
+      "secondary": {
+        "background": {
+          "$value": "{color.brand.blue-mid}",
+          "$description": "Secondary button fill on dark surfaces. Pair with action.secondary.text."
+        },
+        "text": {
+          "$value": "{color.white}",
+          "$description": "Secondary button label on dark surfaces. 5.41:1."
+        }
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{color.brand.blue-light}",
+        "$description": "Default UI border on dark surfaces. 5.36:1 on night."
+      },
+      "accent": {
+        "$value": "{color.brand.orange}",
+        "$description": "Brand accent border on dark surfaces. 5.79:1 on night."
+      }
+    },
+    "status": {
+      "danger": {
+        "background": {
+          "$value": "{color.brand.orange-light}",
+          "$description": "Danger fill on dark surfaces. Pair with status.danger.text."
+        },
+        "text": {
+          "$value": "{color.night}",
+          "$description": "Danger label on dark surfaces."
+        }
+      }
+    }
+  }
+}

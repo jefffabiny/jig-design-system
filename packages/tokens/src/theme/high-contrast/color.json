@@ -1,0 +1,93 @@
+{
+  "color": {
+    "$type": "color",
+    "text": {
+      "default": {
+        "$value": "{color.black}",
+        "$description": "Body text. 21:1 on white."
+      },
+      "muted": {
+        "$value": "{color.black}",
+        "$description": "Secondary text stays black in high contrast."
+      },
+      "brand": {
+        "$value": "{color.black}",
+        "$description": "Links and brand text. Underline still required."
+      },
+      "inverse": {
+        "$value": "{color.white}",
+        "$description": "Text on black surfaces."
+      },
+      "action": {
+        "$value": "{color.black}",
+        "$description": "Action-colored text."
+      }
+    },
+    "surface": {
+      "default": {
+        "$value": "{color.white}",
+        "$description": "Page background."
+      },
+      "subtle": {
+        "$value": "{color.white}",
+        "$description": "Alternate section. High contrast uses borders, not wash."
+      },
+      "warm": {
+        "$value": "{color.white}",
+        "$description": "Warm alternate section."
+      },
+      "brand": {
+        "$value": "{color.black}",
+        "$description": "Brand panel. Pair with text.inverse."
+      },
+      "inverse": {
+        "$value": "{color.black}",
+        "$description": "Dark panel. Pair with text.inverse."
+      }
+    },
+    "action": {
+      "primary": {
+        "background": {
+          "$value": "{color.black}",
+          "$description": "Primary button fill. Pair with action.primary.text."
+        },
+        "text": {
+          "$value": "{color.white}",
+          "$description": "Primary button label. 21:1."
+        }
+      },
+      "secondary": {
+        "background": {
+          "$value": "{color.white}",
+          "$description": "Secondary button fill. Pair with action.secondary.text and a black border."
+        },
+        "text": {
+          "$value": "{color.black}",
+          "$description": "Secondary button label. 21:1."
+        }
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{color.black}",
+        "$description": "Default UI border. 21:1 on white."
+      },
+      "accent": {
+        "$value": "{color.black}",
+        "$description": "Accent border."
+      }
+    },
+    "status": {
+      "danger": {
+        "background": {
+          "$value": "{color.black}",
+          "$description": "Danger fill. Pair with status.danger.text."
+        },
+        "text": {
+          "$value": "{color.white}",
+          "$description": "Danger label."
+        }
+      }
+    }
+  }
+}

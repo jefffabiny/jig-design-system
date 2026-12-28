@@ -1,0 +1,11 @@
+{
+  "radius": {
+    "$type": "dimension",
+    "none": { "$value": "0", "$description": "Square corners." },
+    "sm": { "$value": "0.25rem", "$description": "4px. Skip link and small chips." },
+    "md": { "$value": "0.375rem", "$description": "6px. Buttons and nav items. Live buttons use 0.35rem." },
+    "lg": { "$value": "0.5rem", "$description": "8px. Menus, cards, and mobile CTA." },
+    "xl": { "$value": "0.75rem", "$description": "12px. Large panels." },
+    "pill": { "$value": "999px", "$description": "Fully rounded pills and accent bars." }
+  }
+}

@@ -2,6 +2,7 @@
 /**
  * Check published semantic color pairs against WCAG 2.2 AA.
  * Text pairs: 4.5:1. UI pairs: 3:1.
+ * Runs the light, dark, and high-contrast maps.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -61,11 +62,6 @@ function contrast(a, b) {
   return (hi + 0.05) / (lo + 0.05);
 }
 
-const tokens = {
-  ...flatten(readJson("src/primitive/color.json")),
-  ...flatten(readJson("src/semantic/color.json")),
-};
-
 const pairs = [
   { fg: "color.text.default", bg: "color.surface.default", min: 4.5, kind: "text" },
   { fg: "color.text.default", bg: "color.surface.subtle", min: 4.5, kind: "text" },
@@ -81,19 +77,52 @@ const pairs = [
   { fg: "color.status.danger.text", bg: "color.status.danger.background", min: 4.5, kind: "text" },
   { fg: "color.border.default", bg: "color.surface.default", min: 3, kind: "ui" },
   { fg: "color.border.accent", bg: "color.surface.default", min: 3, kind: "ui" },
+  { fg: "color.action.primary.background", bg: "color.surface.default", min: 3, kind: "ui" },
+  { fg: "focus.color", bg: "color.surface.default", min: 3, kind: "ui" },
+  { fg: "focus.color-inverse", bg: "color.surface.brand", min: 3, kind: "ui" },
+];
+
+const themes = [
+  {
+    name: "light",
+    files: ["src/primitive/color.json", "src/primitive/size.json", "src/semantic/color.json", "src/semantic/focus.json"],
+  },
+  {
+    name: "dark",
+    files: [
+      "src/primitive/color.json",
+      "src/primitive/size.json",
+      "src/theme/dark/color.json",
+      "src/theme/dark/focus.json",
+    ],
+  },
+  {
+    name: "high-contrast",
+    files: [
+      "src/primitive/color.json",
+      "src/primitive/size.json",
+      "src/theme/high-contrast/color.json",
+      "src/theme/high-contrast/focus.json",
+    ],
+  },
 ];
 
 let failed = 0;
-for (const pair of pairs) {
-  const fg = resolve(tokens[pair.fg], tokens);
-  const bg = resolve(tokens[pair.bg], tokens);
-  const ratio = contrast(fg, bg);
-  const ok = ratio + 1e-9 >= pair.min;
-  const mark = ok ? "pass" : "FAIL";
-  console.log(
-    `${mark} ${pair.kind} ${pair.fg} on ${pair.bg}: ${ratio.toFixed(2)}:1 (min ${pair.min}:1)`,
-  );
-  if (!ok) failed += 1;
+
+for (const theme of themes) {
+  const tokens = Object.assign({}, ...theme.files.map((file) => flatten(readJson(file))));
+  console.log(`\n${theme.name}`);
+  for (const pair of pairs) {
+    const fg = resolve(tokens[pair.fg], tokens);
+    const bg = resolve(tokens[pair.bg], tokens);
+    const ratio = contrast(fg, bg);
+    const ok = ratio + 1e-9 >= pair.min;
+    const mark = ok ? "pass" : "FAIL";
+    console.log(
+      `${mark} ${pair.kind} ${pair.fg} on ${pair.bg}: ${ratio.toFixed(2)}:1 (min ${pair.min}:1)`,
+    );
+    if (!ok) failed += 1;
+  }
 }
 
 if (failed) {
@@ -101,4 +130,4 @@ if (failed) {
   process.exit(1);
 }
 
-console.log(`\n${pairs.length} color pairs passed.`);
+console.log(`\n${pairs.length * themes.length} color pairs passed.`);

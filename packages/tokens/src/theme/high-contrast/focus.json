@@ -1,0 +1,24 @@
+{
+  "focus": {
+    "color": {
+      "$type": "color",
+      "$value": "{color.black}",
+      "$description": "Focus ring. 21:1 on white."
+    },
+    "color-inverse": {
+      "$type": "color",
+      "$value": "{color.white}",
+      "$description": "Focus ring on black surfaces."
+    },
+    "width": {
+      "$type": "dimension",
+      "$value": "{size.focus-width-strong}",
+      "$description": "3px focus ring for high contrast."
+    },
+    "offset": {
+      "$type": "dimension",
+      "$value": "{size.focus-offset-strong}",
+      "$description": "3px focus offset for high contrast."
+    }
+  }
+}

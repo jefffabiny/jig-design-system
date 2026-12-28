@@ -1,0 +1,17 @@
+{
+  "motion": {
+    "transition": {
+      "duration": {
+        "$type": "duration",
+        "fast": { "$value": "{motion.duration.fast}", "$description": "Hover and focus transitions." },
+        "normal": { "$value": "{motion.duration.normal}", "$description": "Default UI motion." },
+        "slow": { "$value": "{motion.duration.slow}", "$description": "Disclosure and larger movement." }
+      },
+      "easing": {
+        "$type": "cubicBezier",
+        "standard": { "$value": "{motion.easing.standard}", "$description": "Default UI easing." },
+        "emphasized": { "$value": "{motion.easing.emphasized}", "$description": "Entrance motion." }
+      }
+    }
+  }
+}

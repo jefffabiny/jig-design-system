@@ -1,0 +1,22 @@
+{
+  "motion": {
+    "duration": {
+      "$type": "duration",
+      "instant": { "$value": "0ms", "$description": "No animation. Used when reduced motion is on." },
+      "fast": { "$value": "150ms", "$description": "Hover, focus, and color changes. Live site uses 0.15s." },
+      "normal": { "$value": "200ms", "$description": "Menus and small movement." },
+      "slow": { "$value": "250ms", "$description": "Larger disclosure, such as the mobile menu." }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "standard": {
+        "$value": [0.25, 0.1, 0.25, 1],
+        "$description": "CSS ease. Default for UI transitions."
+      },
+      "emphasized": {
+        "$value": [0.22, 1, 0.36, 1],
+        "$description": "Live hero fade-rise easing."
+      }
+    }
+  }
+}

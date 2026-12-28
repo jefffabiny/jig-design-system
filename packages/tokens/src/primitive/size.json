@@ -1,0 +1,29 @@
+{
+  "size": {
+    "$type": "dimension",
+    "min-target": {
+      "$value": "1.5rem",
+      "$description": "24px. WCAG 2.2 AA minimum target size (2.5.8)."
+    },
+    "primary-target": {
+      "$value": "2.75rem",
+      "$description": "44px. Primary actions. Live .front-btn min-height. Principle 3."
+    },
+    "focus-width": {
+      "$value": "0.125rem",
+      "$description": "2px. Default focus indicator thickness."
+    },
+    "focus-width-strong": {
+      "$value": "0.1875rem",
+      "$description": "3px. High-contrast focus indicator thickness."
+    },
+    "focus-offset": {
+      "$value": "0.125rem",
+      "$description": "2px. Gap between the control and the focus ring."
+    },
+    "focus-offset-strong": {
+      "$value": "0.1875rem",
+      "$description": "3px. Live primary button focus offset."
+    }
+  }
+}

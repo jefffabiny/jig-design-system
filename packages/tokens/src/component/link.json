@@ -1,0 +1,46 @@
+{
+  "link": {
+    "text": {
+      "$type": "color",
+      "$value": "{color.text.brand}",
+      "$description": "Inline link color on light surfaces."
+    },
+    "min-height": {
+      "$type": "dimension",
+      "$value": "{size.target.min}",
+      "$description": "Standalone links. 24px minimum, WCAG 2.5.8."
+    }
+  },
+  "skip-link": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface.default}",
+      "$description": "Skip link fill when focused. Pair with skip-link.text."
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text.default}",
+      "$description": "Skip link label when focused."
+    },
+    "min-height": {
+      "$type": "dimension",
+      "$value": "{size.target.primary}",
+      "$description": "Skip link target when revealed."
+    },
+    "padding-inline": {
+      "$type": "dimension",
+      "$value": "{space.inset.md}",
+      "$description": "Skip link horizontal padding."
+    },
+    "padding-block": {
+      "$type": "dimension",
+      "$value": "{space.inset.sm}",
+      "$description": "Skip link vertical padding."
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.sm}",
+      "$description": "Skip link radius. Matches the live focused skip link."
+    }
+  }
+}
