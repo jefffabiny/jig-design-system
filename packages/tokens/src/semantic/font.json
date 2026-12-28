@@ -1,0 +1,271 @@
+{
+  "font": {
+    "body": {
+      "family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.ui}",
+        "$description": "Default copy on every page."
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.md}",
+        "$description": "Default copy size."
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.regular}",
+        "$description": "Default copy weight."
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": "{font.line-height.body}",
+        "$description": "Default copy line height."
+      }
+    },
+    "lead": {
+      "family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.ui}",
+        "$description": "Hero and page intro."
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.lg}",
+        "$description": "Hero and page intro size."
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.regular}",
+        "$description": "Hero and page intro weight."
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": "{font.line-height.body}",
+        "$description": "Hero and page intro line height."
+      }
+    },
+    "small": {
+      "family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.ui}",
+        "$description": "Helper text and captions."
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.sm}",
+        "$description": "Helper text and captions. 14px floor."
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.regular}",
+        "$description": "Helper text and captions weight."
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": "{font.line-height.body}",
+        "$description": "Helper text and captions line height."
+      }
+    },
+    "label": {
+      "family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.ui}",
+        "$description": "Form labels and footer headings."
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.sm}",
+        "$description": "Form labels and footer headings. 14px floor."
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.semibold}",
+        "$description": "Form labels and footer headings weight."
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": "{font.line-height.snug}",
+        "$description": "Form labels and footer headings line height."
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.label}",
+        "$description": "Use with uppercase footer headings."
+      }
+    },
+    "nav": {
+      "family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.ui}",
+        "$description": "Primary navigation."
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.md}",
+        "$description": "Primary navigation. Replaces the live 15px nav."
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.semibold}",
+        "$description": "Primary navigation. Uses 600 because 500 is not loaded."
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": "{font.line-height.snug}",
+        "$description": "Primary navigation line height."
+      }
+    },
+    "action": {
+      "family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.ui}",
+        "$description": "Button labels."
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.md}",
+        "$description": "Button labels."
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.bold}",
+        "$description": "Button labels. Source Sans 3 at 700."
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": "{font.line-height.snug}",
+        "$description": "Button labels line height."
+      }
+    },
+    "heading": {
+      "display": {
+        "family": {
+          "$type": "fontFamily",
+          "$value": "{font.family.display}",
+          "$description": "Home hero title."
+        },
+        "size": {
+          "$type": "dimension",
+          "$value": "{font.size.6xl}",
+          "$description": "Home hero title. 88px maximum."
+        },
+        "weight": {
+          "$type": "fontWeight",
+          "$value": "{font.weight.bold}",
+          "$description": "Home hero title weight."
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": "{font.line-height.tight}",
+          "$description": "Home hero title line height."
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{font.letter-spacing.display}",
+          "$description": "Home hero title tracking."
+        },
+        "transform": {
+          "$type": "string",
+          "$value": "uppercase",
+          "$description": "Home hero title case."
+        }
+      },
+      "1": {
+        "family": {
+          "$type": "fontFamily",
+          "$value": "{font.family.display}",
+          "$description": "Inner-page h1."
+        },
+        "size": {
+          "$type": "dimension",
+          "$value": "{font.size.4xl}",
+          "$description": "Inner-page h1."
+        },
+        "weight": {
+          "$type": "fontWeight",
+          "$value": "{font.weight.bold}",
+          "$description": "Inner-page h1 weight."
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": "{font.line-height.tight}",
+          "$description": "Inner-page h1 line height."
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{font.letter-spacing.display}",
+          "$description": "Inner-page h1 tracking."
+        },
+        "transform": {
+          "$type": "string",
+          "$value": "uppercase",
+          "$description": "Inner-page h1 case."
+        }
+      },
+      "2": {
+        "family": {
+          "$type": "fontFamily",
+          "$value": "{font.family.display}",
+          "$description": "Section h2."
+        },
+        "size": {
+          "$type": "dimension",
+          "$value": "{font.size.3xl}",
+          "$description": "Section h2."
+        },
+        "weight": {
+          "$type": "fontWeight",
+          "$value": "{font.weight.bold}",
+          "$description": "Section h2 weight."
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": "{font.line-height.tight}",
+          "$description": "Section h2 line height."
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{font.letter-spacing.display}",
+          "$description": "Section h2 tracking."
+        },
+        "transform": {
+          "$type": "string",
+          "$value": "uppercase",
+          "$description": "Section h2 case."
+        }
+      },
+      "3": {
+        "family": {
+          "$type": "fontFamily",
+          "$value": "{font.family.display}",
+          "$description": "Card and h3 titles."
+        },
+        "size": {
+          "$type": "dimension",
+          "$value": "{font.size.xl}",
+          "$description": "Card and h3 titles."
+        },
+        "weight": {
+          "$type": "fontWeight",
+          "$value": "{font.weight.bold}",
+          "$description": "Card and h3 titles weight."
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": "{font.line-height.snug}",
+          "$description": "Card and h3 titles line height."
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{font.letter-spacing.display}",
+          "$description": "Card and h3 titles tracking."
+        },
+        "transform": {
+          "$type": "string",
+          "$value": "uppercase",
+          "$description": "Card and h3 titles case."
+        }
+      }
+    }
+  }
+}

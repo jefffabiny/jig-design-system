@@ -1,0 +1,109 @@
+{
+  "font": {
+    "family": {
+      "display": {
+        "$type": "fontFamily",
+        "$value": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+        "$description": "Rochester Makerspace --front-display. Headings."
+      },
+      "ui": {
+        "$type": "fontFamily",
+        "$value": "\"Source Sans 3\", system-ui, sans-serif",
+        "$description": "Rochester Makerspace --front-ui. Body, UI, buttons, and forms on every page."
+      }
+    },
+    "weight": {
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400,
+        "$description": "Source Sans 3 body. Load this file."
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600,
+        "$description": "Labels, nav, and Barlow Condensed subheads. Load this file."
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700,
+        "$description": "Display headings and button labels. Load Source Sans 3 and Barlow Condensed at 700."
+      }
+    },
+    "size": {
+      "sm": {
+        "$type": "dimension",
+        "$value": "0.875rem",
+        "$description": "14px. Captions, helper text, and labels. Smallest published size."
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "1rem",
+        "$description": "16px. Body, buttons, inputs, and nav."
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "1.125rem",
+        "$description": "18px. Lead paragraphs."
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "1.25rem",
+        "$description": "20px. Card and h3 titles."
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "1.5rem",
+        "$description": "24px. Compact section titles."
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "2rem",
+        "$description": "32px. Inner-page h2."
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "2.5rem",
+        "$description": "40px. Inner-page h1."
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": "3.5rem",
+        "$description": "56px. Hero on small screens."
+      },
+      "6xl": {
+        "$type": "dimension",
+        "$value": "5.5rem",
+        "$description": "88px. Home hero maximum. Matches the live clamp cap."
+      }
+    },
+    "line-height": {
+      "tight": {
+        "$type": "number",
+        "$value": 1.1,
+        "$description": "Display headings."
+      },
+      "snug": {
+        "$type": "number",
+        "$value": 1.25,
+        "$description": "Subheads, nav, and buttons."
+      },
+      "body": {
+        "$type": "number",
+        "$value": 1.6,
+        "$description": "Body copy. Matches the live site and stays above the 1.5 WCAG 1.4.12 floor."
+      }
+    },
+    "letter-spacing": {
+      "display": {
+        "$type": "dimension",
+        "$value": "0.02em",
+        "$description": "Barlow Condensed headings."
+      },
+      "label": {
+        "$type": "dimension",
+        "$value": "0.08em",
+        "$description": "Uppercase labels and footer headings."
+      }
+    }
+  }
+}

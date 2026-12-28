@@ -4,10 +4,12 @@
   "private": true,
   "description": "Brand design tokens built to CSS custom properties",
   "exports": {
-    "./css": "./dist/css/tokens.css"
+    "./css": "./dist/css/tokens.css",
+    "./fonts.css": "./fonts.css"
   },
   "files": [
-    "dist"
+    "dist",
+    "fonts.css"
   ],
   "scripts": {
     "build": "style-dictionary build --config sd.config.mjs && node scripts/check-contrast.mjs",
