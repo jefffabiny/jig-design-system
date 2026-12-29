@@ -46,8 +46,8 @@ function renderIntro() {
         <p>One component per job, reused everywhere, so a fix made once reaches every page. Components are styled only through tokens.</p>
       </section>
       <section>
-        <h2>2. Contrast is built in, not checked after</h2>
-        <p>Semantic tokens come in tested pairs. Text pairs meet 4.5:1. UI pairs and focus indicators meet 3:1. Brand colors that fail get accessible variants, recorded in <a href="/adr/0001-accessible-action-oranges.md">ADR 0001</a>.</p>
+        <h2>2. Accessibility is a first class citizen</h2>
+        <p>WCAG 2.2 AA is a requirement of the tokens, components, and checks. Accessible defaults include contrast-checked pairs, visible focus, minimum targets, and reduced motion. Brand choices that fail get accessible variants, recorded in <a href="/adr/0001-accessible-action-oranges.md">ADR 0001</a>.</p>
       </section>
       <section>
         <h2>3. The most important actions are the easiest to use</h2>

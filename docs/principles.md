@@ -16,19 +16,19 @@ A jig exists so the same cut comes out right every time. Jig components work the
 
 **Tradeoff we accept:** Less freedom to style a single page differently.
 
-## 2. Contrast is built in, not checked after
+## 2. Accessibility is a first class citizen
 
-Color tokens are published as tested pairs, so it isn't possible to pick a text color and background that fail.
+Accessibility is part of Jig from the start. WCAG 2.2 AA is a requirement of the tokens, components, and checks from the first version of each piece.
 
-**Why:** 46 elements across 9 of 9 pages fail WCAG 1.4.3 (Contrast, Minimum). It's the only automated failure on the site, and nearly all of it traces back to a small number of brand color pairings.
+**Why:** The baseline audit found accessibility gaps on the live site. 46 elements across 9 of 9 pages fail WCAG 1.4.3 (Contrast, Minimum). The skip link updates the URL and scrolls, and keyboard focus stays on the document body (B010). Membership PayPal iframes share the title "PayPal," so the plan name is missing from the frame (B011).
 
 **In practice:**
 
-- Semantic tokens come in pairs (`action.primary.background` + `action.primary.text`) and are only used together
-- Every pair is tested in CI: 4.5:1 for text, 3:1 for UI components and focus indicators
-- Brand colors that fail get accessible variants; the change is recorded in an ADR
+- Tokens ship accessible defaults: contrast-checked color pairs (4.5:1 text, 3:1 UI and focus), visible focus rings, 24px minimum targets, and `0ms` motion when reduced motion is on
+- Components cover the keyboard and naming gaps from the audit, including a skip link that moves focus to main and distinct names for third-party frames
+- Brand choices that fail accessibility get an accessible variant; the change is recorded in an ADR
 
-**Tradeoff we accept:** Some brand colors shift slightly darker or lighter than the originals.
+**Tradeoff we accept:** Some brand colors, motion, and visual choices yield when they would keep people from using the site.
 
 ## 3. The most important actions are the easiest to use
 
