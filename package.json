@@ -5,7 +5,9 @@
   "description": "Jig design system workspace",
   "scripts": {
     "build": "pnpm -r --if-present build",
-    "audit:baseline": "node audit/scripts/run-baseline.mjs"
+    "audit:baseline": "node audit/scripts/run-baseline.mjs",
+    "storybook": "pnpm --filter @jig/tokens build && pnpm --filter @jig/storybook storybook",
+    "storybook:build": "pnpm --filter @jig/tokens build && pnpm --filter @jig/storybook build-storybook"
   },
   "license": "ISC",
   "devEngines": {

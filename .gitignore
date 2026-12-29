@@ -4,3 +4,5 @@ dist
 *.log
 .cursor/plans/
 .pnpm-store/
+storybook-static
+debug-storybook.log

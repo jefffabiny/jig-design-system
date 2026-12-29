@@ -9,7 +9,11 @@
     "./figma": "./dist/figma/tokens.json",
     "./figma/dark": "./dist/figma/dark.json",
     "./figma/high-contrast": "./dist/figma/high-contrast.json",
-    "./theme.json": "./dist/wordpress/theme.json"
+    "./theme.json": "./dist/wordpress/theme.json",
+    "./contrast-lib": {
+      "types": "./scripts/contrast-lib.d.ts",
+      "default": "./scripts/contrast-lib.mjs"
+    }
   },
   "files": [
     "dist",
